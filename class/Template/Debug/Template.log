@@ -1,0 +1,10 @@
+﻿  Template.cpp
+C:\Users\Zero\Desktop\Repository\Zero\Template\class\Template\Template.cpp(25,8): error C2248: “class_template_friend::A<int>::data”: 无法访问 private 成员(在“class_template_friend::A<int>”类中声明)
+C:\Users\Zero\Desktop\Repository\Zero\Template\class\Template\Template.cpp(17): message : 参见“class_template_friend::A<int>::data”的声明
+C:\Users\Zero\Desktop\Repository\Zero\Template\class\Template\Template.cpp(24): message : 参见“class_template_friend::A<int>”的声明
+C:\Users\Zero\Desktop\Repository\Zero\Template\class\Template\Template.cpp(23): message : 在编译 类 模板 成员函数“void class_template_friend::B<float>::callBAF(void)”时
+C:\Users\Zero\Desktop\Repository\Zero\Template\class\Template\Template.cpp(33): message : 查看对正在编译的函数 模板 实例化“void class_template_friend::B<float>::callBAF(void)”的引用
+C:\Users\Zero\Desktop\Repository\Zero\Template\class\Template\Template.cpp(32): message : 查看对正在编译的 类 模板 实例化“class_template_friend::B<float>”的引用
+C:\Users\Zero\Desktop\Repository\Zero\Template\class\Template\Template.cpp(26,21): error C2248: “class_template_friend::A<int>::data”: 无法访问 private 成员(在“class_template_friend::A<int>”类中声明)
+C:\Users\Zero\Desktop\Repository\Zero\Template\class\Template\Template.cpp(17): message : 参见“class_template_friend::A<int>::data”的声明
+C:\Users\Zero\Desktop\Repository\Zero\Template\class\Template\Template.cpp(24): message : 参见“class_template_friend::A<int>”的声明
