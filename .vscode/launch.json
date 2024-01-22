@@ -1,5 +1,4 @@
 {
-    // workspaceFolder - fileDirname
     "version": "0.2.0",
     "configurations": [
         {
@@ -26,6 +25,19 @@
                     "ignoreFailures": true
                 }
             ]
+        },
+        {
+            "name": "MacOS_Clang",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/${fileBasenameNoExtension}",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "lldb",
+            "preLaunchTask": "MacOS_Clang"
         }
     ]
 }

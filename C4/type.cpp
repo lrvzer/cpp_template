@@ -38,7 +38,7 @@ namespace _nmsp1
             AClassEx(BoolConstant<val>()); // 创建一个临时对象
         }
 
-        void AClassEx(TrueType )
+        void AClassEx(TrueType)
         {
             T tmpa = 15;
         }
