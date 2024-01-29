@@ -1,5 +1,7 @@
 [Bb]uild/
+out/
 .idea/
 .DS_Store
+.vs/
 
 *.exe
