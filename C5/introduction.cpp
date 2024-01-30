@@ -5,6 +5,11 @@
  * (1) 常规案例
  * SumFixedTraits类模板的作用：通过一个类型，获取另一个类型
  */
+
+#ifdef WIN32
+typedef long long __int64_t;
+#endif
+
 namespace _nmsp1
 {
     /**
