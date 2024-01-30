@@ -102,6 +102,6 @@ int main(int argc, char const* argv[])
     _nmsp3::AddLValueReference_T<decltype(cnew)> dnew = cnew; // int&
 
     _nmsp3::AddRValueReference_T<decltype(bnew)> enew = anew; // int&
-    _nmsp3::AddRValueReference_T<decltype(cnew)> enew = 111;  // int&&
+    _nmsp3::AddRValueReference_T<decltype(cnew)> fnew = 111;  // int&&
     return 0;
 }
