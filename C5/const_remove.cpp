@@ -1,5 +1,9 @@
 #include <iostream>
 
+/**
+ * (5) const 移除
+ *
+ */
 namespace _nmsp1
 {
     template <typename T>
