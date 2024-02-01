@@ -27,7 +27,7 @@ namespace _nmsp1
         {
         }
 
-        A& operator+(const A& obj)
+        A& operator+=(const A& obj)
         {
             m_i += obj.m_i;
             return *this;
@@ -174,11 +174,11 @@ int main(int argc, char const* argv[])
     std::cout << _nmsp1::function<double>(dbArr, dbArr + 2) << std::endl;
 
     _nmsp1::A myaobjArr[] = {
-        _nmsp1::A{2,   3 },
-        _nmsp1::A{ 6,  8 },
-        _nmsp1::A{ 11, 12},
+        _nmsp1::A{ 2,  3},
+        _nmsp1::A{ 6,  8},
+        _nmsp1::A{11, 12},
     };
-    // std::cout << _nmsp1::function<_nmsp1::A>(myaobjArr, myaobjArr + 2).m_i << std::endl;
+    std::cout << _nmsp1::function<_nmsp1::A>(myaobjArr, myaobjArr + 2).m_i << std::endl;
 
     // std::cout << std::is_void<int>::value << std::endl;
     // std::cout << std::is_void<void>::value << std::endl;
