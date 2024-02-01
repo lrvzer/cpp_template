@@ -116,7 +116,7 @@ namespace _nmsp1
 
         for (;;)
         {
-            V<U::value_type, T>::algorithm(sum, *begin); // T为数组成员类型，U为固定萃取类模板
+            V<typename U::value_type, T>::algorithm(sum, *begin); // T为数组成员类型，U为固定萃取类模板
             // sum += (*begin);
             if (begin == end) break;
             ++begin;
