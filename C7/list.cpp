@@ -163,7 +163,9 @@ namespace _nmsp2
 
 int main(int argc, char const* argv[])
 {
+#if WIN
     _CrtSetDbgFlag(_CRTDBG_ALLOC_MEM_DF | _CRTDBG_LEAK_CHECK_DF);
+#endif
     // std::list<int> msgList;
     // msgList.push_back(1);  // 1
     // msgList.push_front(2); // 2 1

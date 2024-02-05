@@ -156,7 +156,7 @@ namespace tplt
     class reverse<TPLT, true>
     {
     public:
-        using type = typename TPLT;
+        using type = TPLT;
     };
 } // namespace tplt
 
